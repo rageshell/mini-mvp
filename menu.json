@@ -1,0 +1,10 @@
+{
+  "items": [
+    { "name": "Barramundi", "price": 38, "category": "Mains", "available": true ,"diet":["(GF)"]},
+    { "name": "Wagyu Striploin", "price": 65, "category": "Mains", "available": true, "diet":["(GF)"] },
+    { "name": "Burrata", "price": 22, "category": "Starters", "available": false, "diet":["(GF)", "(VG)"] },
+    { "name": "Pavlova", "price": 16, "category": "Desserts", "available": true, "diet":["(VG)"] },
+    { "name": "Chips", "price": 12, "category": "Starters", "available": true, "diet":["(GF)", "(VG)"] },
+    { "name": "Lamb Skewers", "price": 24, "category": "Starters", "available": true, "diet":[] }
+  ]
+}
